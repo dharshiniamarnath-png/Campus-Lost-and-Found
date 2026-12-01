@@ -1,14 +1,20 @@
 {
-  "name": "campus-lost-and-found-mern",
+  "name": "campusfind-client",
+  "private": true,
   "version": "1.0.0",
-  "description": "Campus Lost and Found MERN Stack Application",
-  "main": "server/server.js",
+  "type": "module",
   "scripts": {
-    "start": "node server/server.js"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^4.19.2",
-    "mongoose": "^8.5.0"
+    "axios": "^1.7.7",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10"
   }
 }
