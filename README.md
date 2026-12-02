@@ -1,3 +1,4 @@
+
 # CampusFind — Campus Lost & Found (MERN Stack)
 
 Full-stack **Campus Lost & Found** application built with **React (Vite)**, **Node.js**, **Express.js**, and **MongoDB (Mongoose)**.
@@ -25,3 +26,4 @@ npm run dev
 npm test    # Run Express + Mongoose API integration tests
 npm run build  # Build React frontend into client/dist (served automatically by server/server.js)
 ```
+
